@@ -1,0 +1,256 @@
+stage7base
+Benchmark 1920x1080 preset=2 scale=1.00 frames=1555 duration=13.00 fps=119.6 p95ms=8.53 p99ms=8.69 maxms=17.55 over16ms=2 distance=286.0 uploads=3
+Benchmark 1920x1080 preset=1 scale=0.90 frames=1559 duration=13.01 fps=119.9 p95ms=8.52 p99ms=8.60 maxms=8.89 over16ms=0 distance=286.0 uploads=3
+Benchmark 1920x1080 preset=0 scale=0.78 frames=1559 duration=13.01 fps=119.9 p95ms=8.52 p99ms=8.68 maxms=9.09 over16ms=0 distance=286.0 uploads=3
+Route test rendered traversal at every quality PASS
+stage7-verifyLobby
+Launch version=1.0.0 bootMs=882 graphics=NVIDIA GeForce RTX 3060 Laptop GPU
+Route test legacy transfer PASS
+Route test one debit per item and funds check PASS
+Route test outfit and 20 games reload without changing legacy file PASS
+Route test backup recovery PASS
+Route test no movement before start PASS
+Route test menu music loaded PASS
+Route test Chinese menu font PASS
+Route test input DownArrow PASS
+Route test input Enter PASS
+Route test input DownArrow PASS
+Route test input Enter PASS
+Route test preview and confirm cost nothing PASS
+Route test input Enter PASS
+Route test input Enter PASS
+Route test shop confirms one debit PASS
+Route test input RightArrow PASS
+Route test input DownArrow PASS
+Route test input Enter PASS
+Route test input Enter PASS
+Route test input RightArrow PASS
+Route test input DownArrow PASS
+Route test input RightArrow PASS
+Route test input DownArrow PASS
+Route test input Enter PASS
+Route test input Escape PASS
+Route test cancel purchase retains funds PASS
+Route test input Escape PASS
+Route test input DownArrow PASS
+Route test input DownArrow PASS
+Route test input DownArrow PASS
+Route test input Enter PASS
+Route test input Tab PASS
+Route test input RightArrow PASS
+Route test input Tab PASS
+Route test input Enter PASS
+Route test input D PASS
+Route test duplicate bindings swap PASS
+Route test input Enter PASS
+Route test input J PASS
+Route test input Escape PASS
+Route test input Enter PASS
+Route test input J PASS
+Route test rebound control and FOV PASS
+Route test input Escape PASS
+Route test input M PASS
+Route test return from pause settles once PASS
+Route test input Enter PASS
+Route test play from home and record result PASS
+Route test input M PASS
+Route test input DownArrow PASS
+Route test input DownArrow PASS
+Route test input Enter PASS
+Route test input Enter PASS
+Route test history replays exact seed PASS
+stage7-metroShots
+Launch version=1.0.0 bootMs=803 graphics=NVIDIA GeForce RTX 3060 Laptop GPU
+Route test gate slots=96 variants=3 PASS
+Route test double 100m plus five coins PASS
+Route test independent timers PASS
+Route test double expires PASS
+Route test shield kept on scrape PASS
+Route test shield consumed PASS
+Route test protection covers additional crash PASS
+Route test protection expires PASS
+Route test save reload and idempotent settlement PASS
+Route test continuous sides 24m PASS
+Route test continuous sides 31m PASS
+Route test continuous sides 20m PASS
+Route test continuous sides 19m PASS
+Route test four shared metro meshes PASS
+Route test loop formats and 3D audio PASS
+Route test input B PASS
+Route test stable view retains cadence PASS
+Route test input B PASS
+Route test input T PASS
+Route test sprint optics and air speed PASS
+Route test active listener peak=0.1266751 PASS
+Route test input Space PASS
+Route test city reflection available PASS
+Route test depth occlusion after opaque geometry PASS
+Route test four soft shadow cascades PASS
+Route test HDR bloom and tonemapping PASS
+Route test opening magnet and coins PASS
+Route test input S PASS
+Route test input RightArrow PASS
+Route test right arrow at 68.18 distance=72.20 y=3.130 PASS
+Route test first roof multiplier PASS
+View sample 1920x1080 frames=850 seconds=7.106 fps=119.6
+Route test adjacent roof shield and magnet draw PASS
+Route test input Space PASS
+Route test opening magnet and coins PASS
+Route test input S PASS
+Route test input RightArrow PASS
+Route test right arrow at 70.90 distance=74.92 y=3.130 PASS
+Route test first roof multiplier PASS
+View sample 1920x1080 frames=853 seconds=7.249 fps=117.7
+Route test adjacent roof shield and magnet draw PASS
+Route test approach pose PASS
+Route test train spatial source ahead to right PASS
+Route test wheel source behind listener and attenuated PASS
+Route test airborne gesture with no footfalls PASS
+Route test single landing compression PASS
+Route test ramp surface pose PASS
+Route test roof slide gesture PASS
+Route test slalom preview PASS
+Route test stream loop preset=0 coverage=FFF uploads=11 maxLeafTriangles=69104/231840 distantCars=3 PASS
+Route test stream loop preset=1 coverage=FFF uploads=13 maxLeafTriangles=86890/231840 distantCars=2 PASS
+Route test stream loop preset=2 coverage=FFF uploads=12 maxLeafTriangles=89140/231840 distantCars=2 PASS
+Route test escape train PASS
+Route test safe after immunity PASS
+Route test opening gate rescue PASS
+Route test missed roof slide fatal PASS
+Route test clean restart PASS
+Route test adjacent roofs failed 0/144 PASS
+Route test ground train still blocks PASS
+Route test empty lane y at 0.40s=2.17 at 0.72s=0.00 PASS
+Route test buffer jump during slide recovery PASS
+Route test clear beam only from above PASS
+Route test two roof combo with landing sprint=False PASS
+Route test two roof combo with landing sprint=True PASS
+Route test peak speed mixed slalom PASS
+Route test red cross blocks straight run PASS
+Route test ramp failed 0/126 PASS
+Route test straight ramp failed 0/32 PASS
+Route test 10000 joins fallback=0 PASS
+Route test slalom timing variations and recovery quickIntervals=3761 PASS
+Route test gates=137454 closures=30646 noIdleLane=10000 groundActions=54991 PASS
+Route test trains=4999 gap=3 min warning=1.608s PASS
+Route test train speeds 7/12/17/21 counts=1253/1247/1248/1251 PASS
+Route test train 7 sprint=False dodge=False seconds=3.56 PASS
+Route test train 7 sprint=False dodge=True seconds=5.43 PASS
+Route test train 7 sprint=True dodge=False seconds=2.14 PASS
+Route test train 7 sprint=True dodge=True seconds=2.59 PASS
+Route test train 12 sprint=False dodge=False seconds=2.88 PASS
+Route test train 12 sprint=False dodge=True seconds=5.67 PASS
+Route test train 12 sprint=True dodge=False seconds=1.90 PASS
+Route test train 12 sprint=True dodge=True seconds=2.70 PASS
+Route test train 17 sprint=False dodge=False seconds=2.45 PASS
+Route test train 17 sprint=False dodge=True seconds=5.92 PASS
+Route test train 17 sprint=True dodge=False seconds=1.72 PASS
+Route test train 17 sprint=True dodge=True seconds=2.82 PASS
+Route test train 21 sprint=False dodge=False seconds=2.20 PASS
+Route test train 21 sprint=False dodge=True seconds=6.11 PASS
+Route test train 21 sprint=True dodge=False seconds=1.61 PASS
+Route test train 21 sprint=True dodge=True seconds=2.91 PASS
+Route test speed PASS
+Route test input T PASS
+Route test input Space PASS
+Route test input S PASS
+Route test input Space PASS
+Route test input D PASS
+Route test roof PASS
+Route test input Escape PASS
+Route test paused wind PASS
+Route test pause and freeze timers PASS
+Route test input Digit1 PASS
+Route test performance quality while paused PASS
+Route test input RightArrow PASS
+Route test balanced quality via arrow PASS
+Route test input Digit3 PASS
+Route test high quality restores native scale PASS
+Route test input Escape PASS
+Route test wind resumes PASS
+Route test reset movement and ambient loops PASS
+Route test 1800 simulated seconds PASS
+Route stats joins=1082 distance=125525.6 managed_delta=0 brushes=0
+Route test controller traversal without shield PASS
+Route density shifts=2603 jumps=3108 slides=2850 rescueFrames=0
+Route test crash view PASS
+Route test input F PASS
+Route test replay PASS
+Route test fresh seed PASS
+stage7-10min
+Launch version=1.0.0 bootMs=799 graphics=NVIDIA GeForce RTX 3060 Laptop GPU
+Soak second=0.0 metres=0 frames=1 wsMiB=0 privateMiB=0 managedMiB=12 collections=0 uploads=4
+Soak second=60.0 metres=1320 frames=7187 wsMiB=0 privateMiB=0 managedMiB=14 collections=16 uploads=22
+Soak second=120.0 metres=2640 frames=14379 wsMiB=0 privateMiB=0 managedMiB=13 collections=31 uploads=40
+Soak second=180.0 metres=3960 frames=21571 wsMiB=0 privateMiB=0 managedMiB=14 collections=44 uploads=59
+Soak second=240.0 metres=5280 frames=28762 wsMiB=0 privateMiB=0 managedMiB=13 collections=58 uploads=77
+Soak second=300.0 metres=6600 frames=35954 wsMiB=0 privateMiB=0 managedMiB=14 collections=72 uploads=95
+Soak second=360.0 metres=7920 frames=43147 wsMiB=0 privateMiB=0 managedMiB=14 collections=86 uploads=114
+Soak second=420.0 metres=9240 frames=50339 wsMiB=0 privateMiB=0 managedMiB=15 collections=99 uploads=132
+Soak second=480.0 metres=10560 frames=57531 wsMiB=0 privateMiB=0 managedMiB=15 collections=113 uploads=150
+Soak second=540.0 metres=11880 frames=64724 wsMiB=0 privateMiB=0 managedMiB=13 collections=127 uploads=169
+Soak second=600.0 metres=13200 frames=71917 wsMiB=0 privateMiB=0 managedMiB=13 collections=142 uploads=187
+Endurance 2560x1440 seconds=600.0 frames=71917 fps=119.86 p95ms=8.52 p99ms=8.71 maxms=17.84 over16ms=3 cpuCores=0.58 cpuFrameMs=8.34 gpuMs=4.66 gpuSamples=71911 meshes=64/64 distance=13200.1 brushes=0
+Route test ten minute live render PASS
+release-verifyLobby
+Launch version=1.0.0 bootMs=2101 graphics=NVIDIA GeForce RTX 3060 Laptop GPU
+Route test legacy transfer PASS
+Route test one debit per item and funds check PASS
+Route test outfit and 20 games reload without changing legacy file PASS
+Route test backup recovery PASS
+Route test no movement before start PASS
+Route test menu music loaded PASS
+Route test Chinese menu font PASS
+Route test input DownArrow PASS
+Route test input Enter PASS
+Route test input DownArrow PASS
+Route test input Enter PASS
+Route test preview and confirm cost nothing PASS
+Route test input Enter PASS
+Route test input Enter PASS
+Route test shop confirms one debit PASS
+Route test input RightArrow PASS
+Route test input DownArrow PASS
+Route test input Enter PASS
+Route test input Enter PASS
+Route test input RightArrow PASS
+Route test input DownArrow PASS
+Route test input RightArrow PASS
+Route test input DownArrow PASS
+Route test input Enter PASS
+Route test input Escape PASS
+Route test cancel purchase retains funds PASS
+Route test input Escape PASS
+Route test input DownArrow PASS
+Route test input DownArrow PASS
+Route test input DownArrow PASS
+Route test input Enter PASS
+Route test input Tab PASS
+Route test input RightArrow PASS
+Route test input Tab PASS
+Route test input Enter PASS
+Route test input D PASS
+Route test duplicate bindings swap PASS
+Route test input Enter PASS
+Route test input J PASS
+Route test input Escape PASS
+Route test input Enter PASS
+Route test input J PASS
+Route test rebound control and FOV PASS
+Route test input Escape PASS
+Route test input M PASS
+Route test return from pause settles once PASS
+Route test input Enter PASS
+Route test play from home and record result PASS
+Route test input M PASS
+Route test input DownArrow PASS
+Route test input DownArrow PASS
+Route test input Enter PASS
+Route test input Enter PASS
+Route test history replays exact seed PASS
+release-qualityBench
+Launch version=1.0.0 bootMs=800 graphics=NVIDIA GeForce RTX 3060 Laptop GPU
+Benchmark 1920x1080 preset=2 scale=1.00 frames=1555 duration=13.01 fps=119.5 p95ms=8.52 p99ms=8.63 maxms=16.88 over16ms=1 distance=286.0 uploads=3
+Benchmark 1920x1080 preset=1 scale=0.90 frames=1558 duration=13.00 fps=119.8 p95ms=8.51 p99ms=8.63 maxms=9.12 over16ms=0 distance=286.0 uploads=3
+Benchmark 1920x1080 preset=0 scale=0.78 frames=1558 duration=13.00 fps=119.8 p95ms=8.52 p99ms=8.62 maxms=9.68 over16ms=0 distance=286.0 uploads=3
+Route test rendered traversal at every quality PASS
