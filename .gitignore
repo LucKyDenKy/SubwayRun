@@ -13,6 +13,7 @@
 /sc1.png
 /Docs/*
 !/Docs/Release/
+!/Docs/Media/
 !/Docs/Stage7-home.png
 !/Docs/Stage7-boot.png
 .env
